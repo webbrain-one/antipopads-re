@@ -39,6 +39,10 @@ Thanks to [badmojr](https://github.com/badmojr) for his amazing dnslookup script
 
 The content of this project itself is licensed under the [MIT](https://github.com/AdroitAdorKhan/antipopads-re/blob/master/LICENSE) license, and the underlying source code used to format and display that content is licensed under the [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) license.
 
+## False Positives
+
+If you encounter a false positive (e.g., `amazon.com`), please report it via GitHub Issues so it can be removed from the blocklists.
+
 ---
 
 <div align="center">
